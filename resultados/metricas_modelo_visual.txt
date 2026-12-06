@@ -1,0 +1,16 @@
+EVALUACIÓN PRELIMINAR
+
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1-score: 1.0000
+
+                          precision    recall  f1-score   support
+
+microscopio_neurocirugia       1.00      1.00      1.00         2
+      sistema_ortopedico       1.00      1.00      1.00         1
+        torre_endoscopia       1.00      1.00      1.00         2
+
+                accuracy                           1.00         5
+               macro avg       1.00      1.00      1.00         5
+            weighted avg       1.00      1.00      1.00         5

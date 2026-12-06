@@ -1,0 +1,150 @@
+2026-11-29 16:27:48,699 - INFO - Consulta recibida: Quiero comprar un equipo
+2026-11-29 16:27:48,702 - INFO - Intención detectada: ventas
+2026-11-29 16:27:48,716 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'categoria': 'ortopedia', 'zona': 'norte'}
+2026-11-29 16:28:07,517 - INFO - Equipo identificado: Microscopio quirúrgico de neurocirugía
+2026-11-29 16:28:07,531 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'categoria': 'neurocirugia', 'zona': 'norte'}
+2026-11-29 16:41:03,018 - INFO - Consulta recibida: comprar equipo
+2026-11-29 16:41:03,022 - INFO - Intención detectada: ventas
+2026-11-29 16:41:03,035 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'categoria': 'neurocirugia', 'zona': 'centro'}
+2026-11-29 16:41:25,379 - INFO - Decisión generada: {'accion': 'canalizar_postventa'}
+2026-11-29 16:54:52,810 - INFO - Consulta recibida: Quiero comprar un equipo
+2026-11-29 16:54:52,813 - INFO - Intención detectada: ventas
+2026-11-29 16:55:37,360 - INFO - Consulta recibida: quiero comprar 
+2026-11-29 16:55:37,363 - INFO - Intención detectada: ventas
+2026-11-29 16:55:45,956 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'categoria': 'endoscopia', 'zona': 'norte'}
+2026-11-29 16:55:55,385 - INFO - Consulta recibida: quiero comprar
+2026-11-29 16:55:55,389 - INFO - Intención detectada: ventas
+2026-11-29 17:13:50,725 - INFO - Consulta recibida: Hola
+2026-11-29 17:13:50,729 - INFO - Intención detectada: saludo
+2026-11-29 17:13:59,887 - INFO - Consulta recibida: quiero comprar
+2026-11-29 17:13:59,889 - INFO - Intención detectada: ventas
+2026-11-29 17:14:26,301 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'categoria': 'orto', 'zona': 'cetro'}
+2026-11-29 17:14:33,218 - INFO - Consulta recibida: que?
+2026-11-29 17:14:33,221 - INFO - Intención detectada: informacion_general
+2026-11-29 18:30:23,269 - INFO - Consulta recibida: Servicio postventa
+2026-11-29 18:30:23,293 - INFO - Intención detectada: servicio_postventa
+2026-11-29 18:30:29,049 - INFO - Consulta recibida: aja
+2026-11-29 18:30:29,051 - INFO - Intención detectada: despedida
+2026-11-29 18:54:46,233 - INFO - Consulta recibida: Hola
+2026-11-29 18:54:46,236 - INFO - Intención detectada: saludo
+2026-11-29 18:54:52,201 - INFO - Consulta recibida: postventa
+2026-11-29 18:54:52,205 - INFO - Intención detectada: servicio_postventa
+2026-11-29 19:11:50,452 - INFO - Consulta recibida: Hola
+2026-11-29 19:11:50,456 - INFO - Intención detectada: saludo
+2026-11-29 19:11:50,464 - INFO - Decisión generada: {'accion': 'saludar'}
+2026-11-29 19:11:57,157 - INFO - Consulta recibida: postventa
+2026-11-29 19:11:57,161 - INFO - Intención detectada: servicio_postventa
+2026-11-29 19:11:57,170 - INFO - Decisión generada: {'accion': 'canalizar_postventa'}
+2026-11-29 19:11:59,665 - INFO - Consulta recibida: que
+2026-11-29 19:11:59,668 - INFO - Intención detectada: informacion_general
+2026-11-29 19:11:59,677 - INFO - Decisión generada: {'accion': 'desconocida'}
+2026-11-29 19:21:03,567 - INFO - Consulta recibida: Hola
+2026-11-29 19:21:03,572 - INFO - Intención detectada: saludo
+2026-11-29 19:21:03,582 - INFO - Decisión generada: {'accion': 'saludar', 'mensaje': '👋 Hola. ¿En qué puedo ayudarte?'}
+2026-11-29 19:21:10,530 - INFO - Consulta recibida: postventa
+2026-11-29 19:21:10,532 - INFO - Intención detectada: servicio_postventa
+2026-11-29 19:21:10,544 - INFO - Decisión generada: {'accion': 'canalizar_postventa', 'mensaje': '🔧 Su solicitud será canalizada al área de soporte técnico.'}
+2026-11-29 19:21:15,022 - INFO - Consulta recibida: si
+2026-11-29 19:21:15,025 - INFO - Intención detectada: requisitos_compra
+2026-11-29 19:21:15,034 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-11-29 19:23:38,437 - INFO - Consulta recibida: garntias
+2026-11-29 19:23:38,440 - INFO - Intención detectada: despedida
+2026-11-29 19:23:38,449 - INFO - Decisión generada: {'accion': 'finalizar', 'mensaje': '👋 Gracias por utilizar el sistema.'}
+2026-11-29 19:23:43,009 - INFO - Consulta recibida: garantias
+2026-11-29 19:23:43,012 - INFO - Intención detectada: garantia
+2026-11-29 19:23:43,025 - INFO - Decisión generada: {'accion': 'atender_garantia', 'mensaje': '📄 Su solicitud de garantía será atendida por el equipo correspondiente.'}
+2026-11-29 19:23:55,052 - INFO - Consulta recibida: quejas
+2026-11-29 19:23:55,055 - INFO - Intención detectada: queja
+2026-11-29 19:23:55,064 - INFO - Decisión generada: {'accion': 'registrar_queja', 'mensaje': '📋 La queja ha sido registrada y será revisada por un responsable.'}
+2026-12-01 19:42:17,287 - INFO - Consulta recibida: Hola
+2026-12-01 19:42:17,291 - INFO - Intención detectada: saludo
+2026-12-01 19:42:17,300 - INFO - Decisión generada: {'accion': 'saludar', 'mensaje': '👋 Hola. ¿En qué puedo ayudarte?'}
+2026-12-01 19:42:24,083 - INFO - Consulta recibida: quiero comprar un equipo
+2026-12-01 19:42:24,087 - INFO - Intención detectada: ventas
+2026-12-01 19:42:24,096 - INFO - Decisión generada: {'accion': 'solicitar_cliente', 'mensaje': '¿Es usted hospital, médico o proveedor?'}
+2026-12-01 19:45:23,044 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'mensaje': '✅ Su solicitud será canalizada al área comercial de quiero comprar un equipo para un hospital para la zona norte.', 'categoria': 'quiero comprar un equipo para un hospital', 'zona': 'norte'}
+2026-12-01 20:34:29,300 - INFO - Consulta recibida: compra de equipo
+2026-12-01 20:34:29,303 - INFO - Intención detectada: ventas
+2026-12-01 20:34:29,312 - INFO - Decisión generada: {'accion': 'solicitar_cliente', 'mensaje': '¿Es usted hospital, médico o proveedor?'}
+2026-12-03 21:57:57,636 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia.
+2026-12-03 21:57:57,640 - INFO - Intención detectada: requisitos_compra
+2026-12-03 21:57:57,654 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:15:33,706 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia.
+2026-12-03 22:15:33,709 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:15:33,723 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:29:20,751 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 22:29:20,759 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:29:20,770 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:38:16,509 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 22:38:16,514 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:38:16,525 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:38:49,678 - INFO - Consulta recibida: hola
+2026-12-03 22:38:49,682 - INFO - Intención detectada: saludo
+2026-12-03 22:38:49,691 - INFO - Decisión generada: {'accion': 'saludar', 'mensaje': '👋 Hola. ¿En qué puedo ayudarte?'}
+2026-12-03 22:38:57,415 - INFO - Consulta recibida: no
+2026-12-03 22:38:57,420 - INFO - Intención detectada: despedida
+2026-12-03 22:38:57,429 - INFO - Decisión generada: {'accion': 'finalizar', 'mensaje': '👋 Gracias por utilizar el sistema.'}
+2026-12-03 22:39:02,366 - INFO - Consulta recibida: espera
+2026-12-03 22:39:02,370 - INFO - Intención detectada: queja
+2026-12-03 22:39:02,381 - INFO - Decisión generada: {'accion': 'registrar_queja', 'mensaje': '📋 La queja ha sido registrada y será revisada por un responsable.'}
+2026-12-03 22:39:06,636 - INFO - Consulta recibida: que?
+2026-12-03 22:39:06,640 - INFO - Intención detectada: informacion_general
+2026-12-03 22:39:06,652 - INFO - Decisión generada: {'accion': 'mostrar_catalogo', 'mensaje': '📋 Puedo ayudarte con:\n\n✅ Ventas\n✅ Identificación de equipos\n✅ Servicio postventa\n✅ Garantías\n✅ Incidencias técnicas\n✅ Quejas y reclamaciones\n\n¿Cómo puedo ayudarte?'}
+2026-12-03 22:39:10,785 - INFO - Consulta recibida: si
+2026-12-03 22:39:10,793 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:39:10,801 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:45:49,976 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 22:45:49,981 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:45:49,989 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:45:54,280 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 22:45:54,284 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:45:54,294 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:48:40,137 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 22:48:40,141 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:48:40,150 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:58:30,251 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+
+
+2026-12-03 22:58:30,257 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:58:30,266 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 22:58:44,415 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 22:58:44,419 - INFO - Intención detectada: requisitos_compra
+2026-12-03 22:58:44,427 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 23:11:04,423 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 23:11:04,429 - INFO - Intención detectada: requisitos_compra
+2026-12-03 23:11:04,438 - INFO - Decisión generada: {'accion': 'desconocida', 'mensaje': 'No logré comprender la solicitud. ¿Podría reformularla?'}
+2026-12-03 23:54:32,469 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-03 23:54:32,475 - INFO - Intención detectada: ventas
+2026-12-03 23:54:32,491 - INFO - Decisión generada: {'accion': 'solicitar_zona', 'mensaje': '¿En qué zona se encuentra?\n\n- norte\n- centro\n- sur'}
+2026-12-03 23:54:41,570 - INFO - Consulta recibida: SUR
+2026-12-03 23:54:41,577 - INFO - Intención detectada: queja
+2026-12-03 23:54:41,587 - INFO - Decisión generada: {'accion': 'registrar_queja', 'mensaje': '📋 La queja ha sido registrada y será revisada por un responsable.'}
+2026-12-04 19:09:00,466 - INFO - Consulta recibida: Soy responsable de compras de un hospital y necesito una torre de endoscopia
+2026-12-04 19:09:00,471 - INFO - Intención detectada: ventas
+2026-12-04 19:09:00,492 - INFO - Decisión generada: {'accion': 'solicitar_zona', 'mensaje': '¿En qué zona se encuentra?\n\n- norte\n- centro\n- sur'}
+2026-12-04 19:09:05,560 - INFO - Decisión generada: {'accion': 'solicitar_cliente', 'mensaje': '¿Es usted hospital, médico o proveedor?'}
+2026-12-06 11:07:35,691 - INFO - Consulta recibida: Hola
+2026-12-06 11:07:35,694 - INFO - Intención detectada: saludo
+2026-12-06 11:07:35,700 - INFO - Decisión generada: {'accion': 'saludar', 'mensaje': '👋 Hola. ¿En qué puedo ayudarte?'}
+2026-12-06 11:07:40,902 - INFO - Consulta recibida: ventas
+2026-12-06 11:07:40,905 - INFO - Intención detectada: ventas
+2026-12-06 11:07:40,911 - INFO - Decisión generada: {'accion': 'solicitar_cliente', 'mensaje': '¿Es usted hospital, médico o proveedor?'}
+2026-12-06 11:08:46,716 - INFO - Decisión generada: {'accion': 'asignar_vendedor', 'mensaje': '✅ Su solicitud será canalizada al área comercial de ortopedia para la zona norte.', 'categoria': 'ortopedia', 'zona': 'norte'}
+2026-12-06 11:09:00,981 - INFO - Consulta recibida: si
+2026-12-06 11:09:00,986 - INFO - Intención detectada: garantia
+2026-12-06 11:09:00,991 - INFO - Decisión generada: {'accion': 'atender_garantia', 'mensaje': '📄 Su solicitud de garantía será atendida por el equipo correspondiente.'}
+2026-12-06 13:23:54,599 - INFO - Consulta recibida: hola
+2026-12-06 13:23:54,602 - INFO - Intención detectada: saludo
+2026-12-06 13:23:54,613 - INFO - Decisión generada: {'accion': 'saludar', 'mensaje': '👋 Hola. ¿En qué puedo ayudarte?'}
+2026-12-06 13:24:01,575 - INFO - Consulta recibida: info general
+2026-12-06 13:24:01,578 - INFO - Intención detectada: informacion_general
+2026-12-06 13:24:01,582 - INFO - Decisión generada: {'accion': 'mostrar_catalogo', 'mensaje': '📋 Puedo ayudarte con:\n\n✅ Ventas\n✅ Identificación de equipos\n✅ Servicio postventa\n✅ Garantías\n✅ Incidencias técnicas\n✅ Quejas y reclamaciones\n\n¿Cómo puedo ayudarte?'}
+2026-12-06 13:24:13,240 - INFO - Consulta recibida: incidencias tecnicas
+2026-12-06 13:24:13,243 - INFO - Intención detectada: incidencia
+2026-12-06 13:24:13,248 - INFO - Decisión generada: {'accion': 'registrar_incidencia', 'mensaje': '⚠️ La incidencia ha sido registrada para seguimiento.'}
+2026-12-06 13:24:28,892 - INFO - Consulta recibida: garantia
+2026-12-06 13:24:28,894 - INFO - Intención detectada: garantia
+2026-12-06 13:24:28,899 - INFO - Decisión generada: {'accion': 'atender_garantia', 'mensaje': '📄 Su solicitud de garantía será atendida por el equipo correspondiente.'}
+2026-12-06 13:24:36,717 - INFO - Consulta recibida: servicio postventa
+2026-12-06 13:24:36,720 - INFO - Intención detectada: servicio_postventa
+2026-12-06 13:24:36,726 - INFO - Decisión generada: {'accion': 'canalizar_postventa', 'mensaje': '🔧 Su solicitud será canalizada al área de soporte técnico.'}

@@ -3,7 +3,7 @@ import tempfile
 import requests
 import streamlit as st
 
-API_URL = "https://executed-morrison-utilization-larry.trycloudflare.com"
+API_URL =https://added-pressure-leaving-focus.trycloudflare.com 
 
 st.set_page_config(
     page_title="Sistema Inteligente de Atención",
